@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PLADS_1_Recursion(Var_1_26_01_2026)/1.0.0": {
+        "runtime": {
+          "PLADS_1_Recursion(Var_1_26_01_2026).dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PLADS_1_Recursion(Var_1_26_01_2026)/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
